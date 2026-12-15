@@ -21,9 +21,9 @@ ALCOHOL_GRAMS = 8.00
 FINISHED_GRAMS = 10.00
 
 RECIPE = (
-    "La Vie Est Belle-inspired kitchen perfumery: 10.00g eau de parfum, "
+    "La Vie Est Belle-inspired recipe: 10.00g eau de parfum, "
     "20% concentrate.\n"
-    "Weigh (0.01g scale): 0.10g blackcurrant bud absolute, 0.16g pear "
+    "Weigh 0.01g: 0.10g blackcurrant bud absolute (10% in alcohol), 0.16g pear "
     "ester accord, 0.34g iris butter, 0.24g jasmine absolute, 0.18g "
     "orange blossom absolute, 0.34g praline accord (ethyl maltol), "
     "0.36g vanilla absolute, 0.06g patchouli oil, 0.22g tonka "
